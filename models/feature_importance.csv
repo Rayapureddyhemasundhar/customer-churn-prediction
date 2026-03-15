@@ -1,0 +1,45 @@
+Feature,Importance
+tenure_months,0.2641310958482215
+contract_type_Month-to-month,0.19713621431576858
+feedback_score,0.09395615279203341
+feedback_score_risk,0.08736171725164793
+risk_score,0.04489112512218948
+login_frequency,0.037955611500671046
+monthly_charges,0.02440661098673155
+total_charges,0.020282718613259396
+charges_per_tenure,0.018499416641867838
+age_x_income,0.018137832054636188
+charges_to_income_ratio,0.016837325773299352
+support_feedback_interaction,0.016275991106536027
+tenure_x_monthly,0.015856762361096885
+income,0.013543893404230373
+avg_monthly_usage,0.013063626666359438
+login_frequency_x_feature_usage_count,0.012320651474139377
+late_payments,0.011824529545620532
+tickets_per_month,0.011341702942891508
+support_tickets,0.010799119279724352
+avg_charge_per_month,0.01041883792165896
+charge_ratio,0.010066384197372057
+num_services,0.009498295669202262
+age,0.009110513540141746
+support_tickets_x_late_payments,0.008153083655808739
+support_tickets_score,0.0076153896841129375
+late_payments_score,0.006467129561290157
+problem_score,0.0031446938056458556
+feature_usage_count,0.0029096124884615917
+payment_method_Bank transfer,0.0014576193568035262
+marital_status_Single,0.000963596106645464
+contract_type_Two year,0.0006526960608354339
+marital_status_Married,0.00046422754015065527
+payment_method_Credit card,0.00042330696548426933
+marital_status_Divorced,2.8743914869449118e-05
+gender,3.771850592191447e-06
+contract_type_One year,0.0
+payment_method_Electronic,0.0
+payment_method_Mailed check,0.0
+is_long_term,0.0
+is_new_customer,0.0
+tenure_category_6-12mo,0.0
+tenure_category_1-2yr,0.0
+tenure_category_2-4yr,0.0
+tenure_category_4+yr,0.0
